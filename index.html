@@ -24,8 +24,23 @@
 </header>
 
 <main class="wrap">
-  <section id="generation" class="generation" aria-label="Generation and wading outlook"></section>
-  <section class="warning" aria-label="Safety">
+  <div class="layout">
+<nav class="sidenav" aria-label="Guide sections">
+  <button class="sidenav-toggle" aria-expanded="false" onclick="document.querySelector('.sidenav').classList.toggle('open');this.setAttribute('aria-expanded',document.querySelector('.sidenav').classList.contains('open'))">Guide sections</button>
+  <div class="sidenav-links">
+    <h2>Guide sections</h2>
+    <a href="#generation">Generation outlook</a>
+    <a href="#safety">Safety</a>
+    <a href="#map">Access map</a>
+    <a href="#google-map">Google Maps pins</a>
+    <a href="#wade">Wade</a>
+    <a href="#drift">Drift: ramps and shuttles</a>
+    <a href="#sources">Sources</a>
+  </div>
+</nav>
+<div class="content">
+<section id="generation" class="generation" aria-label="Generation and wading outlook"></section>
+  <section class="warning" id="safety" aria-label="Safety">
     <strong>Wade only when TVA is not generating.</strong>
     Both rivers rise fast and without much warning once the turbines start. Check the release schedule for
     <a href="https://www.tva.com/environment/lake-levels/south-holston">South Holston</a> and
@@ -57,7 +72,7 @@
     <iframe src="https://www.google.com/maps/d/embed?mid=10nAWgnC92Nww_8nBVkmve0xFPGgNh8E" title="SoHo &amp; Watauga Wade Access in Google My Maps" loading="lazy" allowfullscreen></iframe>
   </section>
 
-  <section class="rivers">
+  <section class="rivers" id="wade">
     <article id="soho-guide">
       <h2>South Holston</h2>
       <p class="sub">South Holston Dam to Bluff City, about 14 river miles</p>
@@ -80,6 +95,37 @@
     </article>
   </section>
 
+
+  <section class="drift" id="drift">
+    <h2>Drift: ramps and shuttles</h2>
+    <p>Floating these tailwaters runs on the opposite water from wading: a drift wants TVA generation, where wading wants none. One unit on the South Holston is drift water. Check the same TVA schedules before a float, and never wade a reach you are floating through on a rising release.</p>
+    <div class="cards">
+      <div>
+        <h3>Ramps, South Holston</h3>
+        <ul>
+          <li><b>Emmett Bridge access</b> (TWRA river mile 0.76): ramp at the Holston View Dam Rd bridge, just below the weir.</li>
+          <li><b>South Holston Dam parking and ramp</b>: inside the TVA dam reservation.</li>
+          <li><b>Big Springs access</b> (river mile 7.23): public ramp and parking between the Hickory Tree and Weaver Pike crossings.</li>
+          <li><b>J. Forrest Thomas Access Area</b> (river mile 12.1): public ramp on the lower river.</li>
+          <li><b>Bluff City ramp</b>: bottom of the tailwater, mostly a float take-out.</li>
+        </ul>
+        <h3>Float stretches</h3>
+        <ul>
+          <li>Emmett Bridge to Big Springs: about 6.5 miles (RM 0.76 to 7.23).</li>
+          <li>Big Springs to J. Forrest Thomas: about 4.9 miles (RM 7.23 to 12.1).</li>
+          <li>J. Forrest Thomas to Bluff City: about 2 miles, the bottom of the tailwater.</li>
+          <li>Emmett Bridge to Katie's Flats: the short upper float JD fished in October 2026, taking a 27.5-inch brown (JD's report in his October 2026 email thread with Jud Gee of Camp Stonefly).</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ramps, Watauga</h3>
+        <p><b>Old Bristol Hwy bridge and ramp</b>, by David McQueen Riverside Park in Elizabethton, is the formal ramp on the mapped reach. The other mapped Watauga points are wade, parking, and bridge accesses; treat hand launches there as informal and confirm on site.</p>
+        <h3>Shuttles</h3>
+        <p>No commercial shuttle service for these reaches is documented in JD's email, so plan the shuttle as part of the float. Guided trips include the shuttle: BJ West of TN Fly Angler runs JD's December 19 South Holston drift, and Jud Gee's guide recommendation (October 2026) is Charles Humphrey of <a href="https://www.beastcoastanglers.com/">Beast Coast Anglers</a>, a Camp Stonefly member who fishes these rivers most of the time. For a self-run float, use the ramp pairs in this section and leave the take-out vehicle at the downstream ramp before launching.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="cards">
     <div>
       <h3>Take it on the water</h3>
@@ -93,7 +139,7 @@
     </div>
   </section>
 
-  <section class="sources">
+  <section class="sources" id="sources">
     <h3>Sources</h3>
     <ul>
       <li>Access point positions and river lines: &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL), queried December 2026.</li>
@@ -103,9 +149,12 @@
       <li><a href="https://www.tn.gov/content/dam/tn/twra/documents/fishing/trout/Wilbur-Tailwater-Trout-Fishery-Management-Plan.pdf">TWRA Wilbur Tailwater Trout Fishery Management Plan</a></li>
       <li><a href="https://www.tn.gov/twra/fishing-regs/trout-regulations.html">TWRA trout regulations</a> (slot, creel, spawning closures, Quality Zone), checked December 14, 2026</li>
       <li>Emmett Bridge, Big Springs and J. Forrest Thomas: OpenStreetMap access points, with river miles from TWRA access signage</li>
+      <li>Drift stretches and ramps: the access data above with TWRA river miles; Katie's Flats float and the Beast Coast Anglers recommendation: JD's October 2026 email thread with Jud Gee, Camp Stonefly</li>
     </ul>
     <p class="fine">Positions are taken from OpenStreetMap and haven't all been checked on the ground. Conditions, access and regulations change. Confirm on site and with TWRA.</p>
   </section>
+</div>
+</div>
 </main>
 
 <footer class="wrap">Human-Curated, AI-Enabled (HCAE)</footer>
