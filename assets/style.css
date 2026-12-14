@@ -110,6 +110,8 @@ i.wade { background: #4caf7a; } i.settling { background: #f2c14e; } i.gen { back
 .pin { width: 28px; height: 28px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(16,36,28,.4);
   color: #fff; font: 700 13px/24px system-ui, sans-serif; text-align: center; }
 .pin.soho { background: var(--soho); } .pin.watauga { background: var(--watauga); }
+.pin.shop { background: #a67c00; font-size: 13px; }
+.tag.shop { background: #a67c00; color: #fff; }
 .pin.hollow { background: rgba(255,255,255,.25); color: var(--ink); border-color: var(--ink); }
 .pin-wrap { background: transparent; border: 0; }
 #list .num { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 50%;
