@@ -11,7 +11,7 @@ changed=0
 git -C "$R" diff --quiet -- data/schedule-signature.txt || changed=1
 last=$(git -C "$R" log -1 --format=%ct -- data/generation.json 2>/dev/null || echo 0)
 age=$(( $(date +%s) - ${last:-0} ))
-if [ $changed -eq 1 ] || [ $age -ge 5400 ] || [ "${FORCE:-0}" = 1 ]; then
+if [ $changed -eq 1 ] || [ $age -ge 5000 ] || [ "${FORCE:-0}" = 1 ]; then
   git -C "$R" add data/generation.json data/schedule-signature.txt assets/generation.js
   git -C "$R" -c user.name="soho-watauga-bot" -c user.email="soho-watauga-bot@users.noreply.github.com" \
     commit -q -m "Update TVA generation snapshot$([ $changed -eq 1 ] && echo ' (schedule changed)')
