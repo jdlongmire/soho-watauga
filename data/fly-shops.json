@@ -1,0 +1,86 @@
+[
+ {
+  "name": "Hellbender Outfitters",
+  "town": "Elizabethton",
+  "address": "547 E Elk Ave, Elizabethton, TN 37643",
+  "lat": 36.34823,
+  "lon": -82.21483,
+  "phone": "423-518-1025",
+  "drive_min": 10,
+  "drive_mi": 4.3,
+  "band": "within",
+  "notes": "Outdoor shop on Elk Avenue stocking rods, reels, flies and tackle for the Watauga and the South Holston. The closest shop to camp."
+ },
+ {
+  "name": "Appalachian Outpost",
+  "town": "Elizabethton",
+  "address": "1432 Broad St, Elizabethton, TN 37643",
+  "lat": 36.35718,
+  "lon": -82.17955,
+  "phone": "423-677-3327",
+  "drive_min": 13,
+  "drive_mi": 6.3,
+  "band": "within",
+  "notes": "Family-owned outdoor store with a fully equipped fly shop: a large fly selection, rods, reels, and tackle for trout and bass."
+ },
+ {
+  "name": "Mahoney's Outfitters",
+  "town": "Johnson City",
+  "address": "830 Sunset Dr, Johnson City, TN 37604",
+  "lat": 36.334135,
+  "lon": -82.389215,
+  "phone": "423-282-5413",
+  "drive_min": 15,
+  "drive_mi": 10.3,
+  "band": "within",
+  "notes": "The area's largest full-service fly fishing department, inside the big outdoor store (fly department since 1991). This is the Mahoney's on JD's shuttle list. Hours: Mon to Fri 10 AM to 7 PM, Sat 10 AM to 6 PM, Sun 1 PM to 5 PM."
+ },
+ {
+  "name": "Eastern Fly Outfitters",
+  "town": "Piney Flats",
+  "address": "6209 Bristol Hwy, Piney Flats, TN 37686",
+  "lat": 36.421088,
+  "lon": -82.323122,
+  "phone": "423-538-3007",
+  "drive_min": 20,
+  "drive_mi": 15.1,
+  "band": "within",
+  "notes": "Fly shop, outfitter and learning center set between the two rivers, guiding both. A TWRA wader cleaning station sits at this address, maintained by the Overmountain Chapter of Trout Unlimited. Hours: Mon to Fri 9 AM to 6 PM, Sat 9 AM to 5 PM."
+ },
+ {
+  "name": "Tailwaters Fly Company",
+  "town": "Bluff City",
+  "address": "4183 Bluff City Hwy Unit C, Bluff City, TN 37618",
+  "lat": 36.475667,
+  "lon": -82.263633,
+  "phone": "423-440-0591",
+  "drive_min": 23,
+  "drive_mi": 15.3,
+  "band": "within",
+  "notes": "Bluff City shop near Boone Lake, strong on fly tying, with tying classes at the shop. Handy for the lower South Holston. Hours: Mon to Sat 8:30 AM to 5 PM, closed Sunday."
+ },
+ {
+  "name": "The Fly Box",
+  "town": "Bristol",
+  "address": "500 Hickory Tree Rd, Bristol, TN 37620",
+  "lat": 36.541812,
+  "lon": -82.140767,
+  "phone": "423-573-5668",
+  "drive_min": 34,
+  "drive_mi": 26.6,
+  "band": "beyond",
+  "notes": "Fly shop with a deli and taproom on Hickory Tree Road, on the way up to the upper South Holston."
+ },
+ {
+  "name": "South Holston River Fly Shop",
+  "town": "Bristol",
+  "address": "608 Emmett Rd, Bristol, TN 37620",
+  "lat": 36.531954,
+  "lon": -82.113965,
+  "phone": "423-878-2822",
+  "drive_min": 37,
+  "drive_mi": 24.4,
+  "band": "beyond",
+  "notes": "The river's own shop at Emmett Bridge, run by Matt Champion (named in the Wild Bearings Outdoors video). The stop to make when already up at the dam. Hours: Mon to Sat 8 AM to 5 PM."
+ }
+]
