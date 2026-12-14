@@ -90,3 +90,12 @@ i.wade { background: #4caf7a; } i.settling { background: #f2c14e; } i.gen { back
 .gen-legend span { display: flex; align-items: center; gap: 5px; } .gen-legend i { width: 16px; height: 12px; }
 .gen-rules { font-size: 14px; margin-top: 10px; } .gen-rules summary { cursor: pointer; color: var(--river); }
 @media (max-width: 860px) { .gen-grid { grid-template-columns: 1fr; } }
+
+.gmap { margin: 28px 0; }
+.gmap h2 { margin: 0 0 6px; }
+.gmap p { margin: 0 0 12px; }
+.gmap small { color: var(--muted); }
+.gmap iframe { width: 100%; height: 520px; border: 0; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+#list li .note { display: block; color: #445; font-size: 13px; margin-top: 3px; line-height: 1.35; }
+.popup .remind { color: #a33; font-weight: 600; }
+@media (max-width: 700px) { .gmap iframe { height: 420px; } }

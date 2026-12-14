@@ -3,7 +3,8 @@
   const RIVER_COLORS = { soho: "#2b7a9b", watauga: "#3f8f5f" };
   const RIVER_NAMES = { soho: "South Holston", watauga: "Watauga" };
   const TYPE_NAMES = { wade: "Prime wade access", parking: "Parking", ramp: "Ramp", bridge: "Bridge", public: "Public bank" };
-  const CONFIDENCE = { mapped: "Named in OpenStreetMap", inferred: "Name inferred from location", unnamed: "Unnamed: confirm it's public" };
+  const CONFIDENCE = { mapped: "Location named in OpenStreetMap.", inferred: "Name inferred from location. Confirm on site.", unnamed: "Unnamed in OpenStreetMap. Confirm it is public before you park." };
+  const REMIND = p => (p.type === "wade" || p.type === "public") ? `<p class="remind">Wade only when TVA is not generating.</p>` : "";
 
   const map = L.map("map", { scrollWheelZoom: false }).setView([36.43, -82.2], 11);
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
@@ -26,7 +27,7 @@
       fillColor: COLORS[p.type], fillOpacity: solid ? 0.9 : 0.15
     }).bindPopup(
       `<div class="popup"><span class="tag">${RIVER_NAMES[p.river]} &middot; ${TYPE_NAMES[p.type]}</span>` +
-      `<p><b>${p.name}</b></p><p>${p.notes}</p><p class="tag">${CONFIDENCE[p.confidence]}</p>` +
+      `<p><b>${p.name}</b></p><p>${p.notes}</p><p class="tag">${CONFIDENCE[p.confidence]}</p>${REMIND(p)}` +
       `<p><a href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}" target="_blank" rel="noopener">Directions &rarr;</a> &nbsp; <a href="${gmaps(p)}" target="_blank" rel="noopener">View in Google Maps</a></p></div>`
     );
     m.point = p;
@@ -48,7 +49,7 @@
       for (const m of markers.filter(m => m.point.river === r)) {
         m.addTo(map); shown.push(m);
         const li = document.createElement("li");
-        li.innerHTML = `<b><i class="dot ${m.point.type}"></i>${m.point.name}</b><small>${TYPE_NAMES[m.point.type]}</small>`;
+        li.innerHTML = `<b><i class="dot ${m.point.type}"></i>${m.point.name}</b><small>${TYPE_NAMES[m.point.type]}</small><span class="note">${m.point.notes} ${CONFIDENCE[m.point.confidence]}</span>`;
         li.onclick = () => { map.setView(m.getLatLng(), 15); m.openPopup(); };
         list.appendChild(li);
       }
