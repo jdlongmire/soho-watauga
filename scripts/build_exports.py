@@ -12,17 +12,37 @@ rivers = {"soho": "South Holston", "watauga": "Watauga"}
     "features": [{"type": "Feature", "properties": {k: v for k, v in p.items() if k not in ("lat", "lon")},
                   "geometry": {"type": "Point", "coordinates": [p["lon"], p["lat"]]}} for p in pts]}, indent=1))
 
+TYPE_NAMES = {"wade": "Prime wade access", "parking": "Parking", "ramp": "Ramp",
+              "bridge": "Bridge access", "public": "Public bank"}
+STATUS = {"mapped": "Location named in OpenStreetMap.",
+          "inferred": "Name inferred from location. Confirm on site.",
+          "unnamed": "Unnamed in OpenStreetMap. Confirm it is public before you park."}
+ICONS = {"wade": "red", "parking": "wht", "ramp": "blu", "bridge": "ylw", "public": "grn"}
+
+
+def note(p):
+    parts = [TYPE_NAMES[p["type"]] + ".", p["notes"], STATUS[p["confidence"]]]
+    if p["type"] in ("wade", "public"):
+        parts.append("Wade only when TVA is not generating.")
+    parts.append(f"Directions: https://www.google.com/maps/dir/?api=1&destination={p['lat']},{p['lon']}")
+    return "\n\n".join(parts)
+
+
+styles = "".join(
+    f'<Style id="{t}"><IconStyle><Icon><href>https://maps.google.com/mapfiles/kml/paddle/{c}-circle.png</href></Icon></IconStyle></Style>'
+    for t, c in ICONS.items())
 folders = []
 for key, label in rivers.items():
     marks = "".join(
-        f"<Placemark><name>{escape(p['name'])}</name><description>{escape(p['notes'])} [{p['type']}, {p['confidence']}]</description>"
+        f"<Placemark><name>{escape(p['name'])}</name><styleUrl>#{p['type']}</styleUrl>"
+        f"<description>{escape(note(p))}</description>"
         f"<Point><coordinates>{p['lon']},{p['lat']},0</coordinates></Point></Placemark>"
         for p in pts if p["river"] == key)
     folders.append(f"<Folder><name>{label}</name>{marks}</Folder>")
 (root / "downloads").mkdir(exist_ok=True)
 (root / "downloads/soho-watauga-access.kml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document>'
-    f"<name>SoHo and Watauga wade access</name>{''.join(folders)}</Document></kml>\n")
+    f"<name>SoHo and Watauga wade access</name>{styles}{''.join(folders)}</Document></kml>\n")
 
 wpts = "".join(
     f'<wpt lat="{p["lat"]}" lon="{p["lon"]}"><name>{escape(p["name"])}</name><desc>{escape(p["notes"])}</desc></wpt>'

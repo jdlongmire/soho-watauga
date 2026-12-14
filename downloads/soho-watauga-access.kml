@@ -1,1 +1,125 @@
-<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>SoHo and Watauga wade access</name><Folder><name>South Holston</name><Placemark><name>Osceola Island footbridge</name><description>Way onto the island trails and the riffles below the weir. The best wade water on the upper river. [wade, mapped]</description><Point><coordinates>-82.1099,36.525,0</coordinates></Point></Placemark><Placemark><name>Weir parking, Holston View Dam Rd</name><description>Parking on the weir side. The Holston View Dam Rd bridge is just downstream. [parking, mapped]</description><Point><coordinates>-82.1159,36.5275,0</coordinates></Point></Placemark><Placemark><name>South Holston Dam parking and ramp</name><description>Inside the TVA South Holston Dam Reservation, which is public land. Water between the dam and the weir. [ramp, mapped]</description><Point><coordinates>-82.103,36.5214,0</coordinates></Point></Placemark><Placemark><name>TVA undeveloped recreation area</name><description>Public TVA bank below the weir. [public, mapped]</description><Point><coordinates>-82.111,36.5213,0</coordinates></Point></Placemark><Placemark><name>Hickory Tree Rd (SR 44) bridge</name><description>First road crossing below the weir. Long flats that wade well at low water. [bridge, mapped]</description><Point><coordinates>-82.1362,36.516,0</coordinates></Point></Placemark><Placemark><name>Ramp between Hickory Tree and Weaver Pike</name><description>Unnamed ramp in OpenStreetMap. Confirm the access is public before you park. [ramp, unnamed]</description><Point><coordinates>-82.1618,36.4976,0</coordinates></Point></Placemark><Placemark><name>Weaver Pike / Old Weaver Pike bridges</name><description>Mid-river crossings. [bridge, mapped]</description><Point><coordinates>-82.198,36.486,0</coordinates></Point></Placemark><Placemark><name>Lower-river ramp</name><description>Unnamed ramp in OpenStreetMap. Confirm the access is public before you park. [ramp, unnamed]</description><Point><coordinates>-82.2251,36.464,0</coordinates></Point></Placemark><Placemark><name>Bluff City ramp</name><description>Bottom of the tailwater. Mostly a float take-out. [ramp, mapped]</description><Point><coordinates>-82.2641,36.4766,0</coordinates></Point></Placemark></Folder><Folder><name>Watauga</name><Placemark><name>Wilbur Dam TVA angler parking</name><description>TVA angler access right below Wilbur Dam. Big fish from here down to Siam. [wade, mapped]</description><Point><coordinates>-82.1281,36.3423,0</coordinates></Point></Placemark><Placemark><name>Wilbur Dam Rd angler parking</name><description>Second lot, by the Wilbur Dam Rd bridge. [parking, mapped]</description><Point><coordinates>-82.1162,36.3396,0</coordinates></Point></Placemark><Placemark><name>Siam Bridge (likely)</name><description>A Wilbur Dam Rd crossing with no name in OpenStreetMap. Very likely Siam Bridge, a popular wade access. [wade, inferred]</description><Point><coordinates>-82.1545,36.351,0</coordinates></Point></Placemark><Placemark><name>Hunter area, Broad St crossing</name><description>TWRA access plus a lot of informal roadside wading. The Hunter name is inferred from location. Some nearby lots are private. [wade, inferred]</description><Point><coordinates>-82.1687,36.3682,0</coordinates></Point></Placemark><Placemark><name>US 19E bridge, Elizabethton</name><description>In-town crossing. [bridge, mapped]</description><Point><coordinates>-82.2068,36.3548,0</coordinates></Point></Placemark><Placemark><name>Old Bristol Hwy bridge and ramp</name><description>In-town ramp by David McQueen Riverside Park. [ramp, mapped]</description><Point><coordinates>-82.2234,36.3565,0</coordinates></Point></Placemark><Placemark><name>Sycamore Shoals State Historic Area</name><description>State park bank with parking. [public, mapped]</description><Point><coordinates>-82.2538,36.3439,0</coordinates></Point></Placemark><Placemark><name>Smalling Rd bridge</name><description>Top of TVA's 2.5-mile Quality Trout Zone. [wade, mapped]</description><Point><coordinates>-82.283,36.3459,0</coordinates></Point></Placemark><Placemark><name>Watauga River Bluffs SNA parking</name><description>Trail connector built for wading anglers in the Quality Zone. [wade, mapped]</description><Point><coordinates>-82.2979,36.365,0</coordinates></Point></Placemark></Folder></Document></kml>
+<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>SoHo and Watauga wade access</name><Style id="wade"><IconStyle><Icon><href>https://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon></IconStyle></Style><Style id="parking"><IconStyle><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-circle.png</href></Icon></IconStyle></Style><Style id="ramp"><IconStyle><Icon><href>https://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon></IconStyle></Style><Style id="bridge"><IconStyle><Icon><href>https://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon></IconStyle></Style><Style id="public"><IconStyle><Icon><href>https://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon></IconStyle></Style><Folder><name>South Holston</name><Placemark><name>Osceola Island footbridge</name><styleUrl>#wade</styleUrl><description>Prime wade access.
+
+Way onto the island trails and the riffles below the weir. The best wade water on the upper river.
+
+Location named in OpenStreetMap.
+
+Wade only when TVA is not generating.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.525,-82.1099</description><Point><coordinates>-82.1099,36.525,0</coordinates></Point></Placemark><Placemark><name>Weir parking, Holston View Dam Rd</name><styleUrl>#parking</styleUrl><description>Parking.
+
+Parking on the weir side. The Holston View Dam Rd bridge is just downstream.
+
+Location named in OpenStreetMap.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.5275,-82.1159</description><Point><coordinates>-82.1159,36.5275,0</coordinates></Point></Placemark><Placemark><name>South Holston Dam parking and ramp</name><styleUrl>#ramp</styleUrl><description>Ramp.
+
+Inside the TVA South Holston Dam Reservation, which is public land. Water between the dam and the weir.
+
+Location named in OpenStreetMap.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.5214,-82.103</description><Point><coordinates>-82.103,36.5214,0</coordinates></Point></Placemark><Placemark><name>TVA undeveloped recreation area</name><styleUrl>#public</styleUrl><description>Public bank.
+
+Public TVA bank below the weir.
+
+Location named in OpenStreetMap.
+
+Wade only when TVA is not generating.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.5213,-82.111</description><Point><coordinates>-82.111,36.5213,0</coordinates></Point></Placemark><Placemark><name>Hickory Tree Rd (SR 44) bridge</name><styleUrl>#bridge</styleUrl><description>Bridge access.
+
+First road crossing below the weir. Long flats that wade well at low water.
+
+Location named in OpenStreetMap.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.516,-82.1362</description><Point><coordinates>-82.1362,36.516,0</coordinates></Point></Placemark><Placemark><name>Ramp between Hickory Tree and Weaver Pike</name><styleUrl>#ramp</styleUrl><description>Ramp.
+
+Mid-river ramp between the Hickory Tree and Weaver Pike crossings.
+
+Unnamed in OpenStreetMap. Confirm it is public before you park.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.4976,-82.1618</description><Point><coordinates>-82.1618,36.4976,0</coordinates></Point></Placemark><Placemark><name>Weaver Pike / Old Weaver Pike bridges</name><styleUrl>#bridge</styleUrl><description>Bridge access.
+
+Mid-river crossings.
+
+Location named in OpenStreetMap.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.486,-82.198</description><Point><coordinates>-82.198,36.486,0</coordinates></Point></Placemark><Placemark><name>Lower-river ramp</name><styleUrl>#ramp</styleUrl><description>Ramp.
+
+Lower-river ramp above Bluff City.
+
+Unnamed in OpenStreetMap. Confirm it is public before you park.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.464,-82.2251</description><Point><coordinates>-82.2251,36.464,0</coordinates></Point></Placemark><Placemark><name>Bluff City ramp</name><styleUrl>#ramp</styleUrl><description>Ramp.
+
+Bottom of the tailwater. Mostly a float take-out.
+
+Location named in OpenStreetMap.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.4766,-82.2641</description><Point><coordinates>-82.2641,36.4766,0</coordinates></Point></Placemark></Folder><Folder><name>Watauga</name><Placemark><name>Wilbur Dam TVA angler parking</name><styleUrl>#wade</styleUrl><description>Prime wade access.
+
+TVA angler access right below Wilbur Dam. Big fish from here down to Siam.
+
+Location named in OpenStreetMap.
+
+Wade only when TVA is not generating.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.3423,-82.1281</description><Point><coordinates>-82.1281,36.3423,0</coordinates></Point></Placemark><Placemark><name>Wilbur Dam Rd angler parking</name><styleUrl>#parking</styleUrl><description>Parking.
+
+Second lot, by the Wilbur Dam Rd bridge.
+
+Location named in OpenStreetMap.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.3396,-82.1162</description><Point><coordinates>-82.1162,36.3396,0</coordinates></Point></Placemark><Placemark><name>Siam Bridge (likely)</name><styleUrl>#wade</styleUrl><description>Prime wade access.
+
+A Wilbur Dam Rd crossing with no name in OpenStreetMap. Very likely Siam Bridge, a popular wade access.
+
+Name inferred from location. Confirm on site.
+
+Wade only when TVA is not generating.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.351,-82.1545</description><Point><coordinates>-82.1545,36.351,0</coordinates></Point></Placemark><Placemark><name>Hunter area, Broad St crossing</name><styleUrl>#wade</styleUrl><description>Prime wade access.
+
+TWRA access plus a lot of informal roadside wading. The Hunter name is inferred from location. Some nearby lots are private.
+
+Name inferred from location. Confirm on site.
+
+Wade only when TVA is not generating.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.3682,-82.1687</description><Point><coordinates>-82.1687,36.3682,0</coordinates></Point></Placemark><Placemark><name>US 19E bridge, Elizabethton</name><styleUrl>#bridge</styleUrl><description>Bridge access.
+
+In-town crossing.
+
+Location named in OpenStreetMap.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.3548,-82.2068</description><Point><coordinates>-82.2068,36.3548,0</coordinates></Point></Placemark><Placemark><name>Old Bristol Hwy bridge and ramp</name><styleUrl>#ramp</styleUrl><description>Ramp.
+
+In-town ramp by David McQueen Riverside Park.
+
+Location named in OpenStreetMap.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.3565,-82.2234</description><Point><coordinates>-82.2234,36.3565,0</coordinates></Point></Placemark><Placemark><name>Sycamore Shoals State Historic Area</name><styleUrl>#public</styleUrl><description>Public bank.
+
+State park bank with parking.
+
+Location named in OpenStreetMap.
+
+Wade only when TVA is not generating.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.3439,-82.2538</description><Point><coordinates>-82.2538,36.3439,0</coordinates></Point></Placemark><Placemark><name>Smalling Rd bridge</name><styleUrl>#wade</styleUrl><description>Prime wade access.
+
+Top of TVA's 2.5-mile Quality Trout Zone.
+
+Location named in OpenStreetMap.
+
+Wade only when TVA is not generating.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.3459,-82.283</description><Point><coordinates>-82.283,36.3459,0</coordinates></Point></Placemark><Placemark><name>Watauga River Bluffs SNA parking</name><styleUrl>#wade</styleUrl><description>Prime wade access.
+
+Trail connector built for wading anglers in the Quality Zone.
+
+Location named in OpenStreetMap.
+
+Wade only when TVA is not generating.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.365,-82.2979</description><Point><coordinates>-82.2979,36.365,0</coordinates></Point></Placemark></Folder></Document></kml>

@@ -93,7 +93,7 @@
     "name": "Ramp between Hickory Tree and Weaver Pike",
     "type": "ramp",
     "confidence": "unnamed",
-    "notes": "Unnamed ramp in OpenStreetMap. Confirm the access is public before you park."
+    "notes": "Mid-river ramp between the Hickory Tree and Weaver Pike crossings."
    },
    "geometry": {
     "type": "Point",
@@ -127,7 +127,7 @@
     "name": "Lower-river ramp",
     "type": "ramp",
     "confidence": "unnamed",
-    "notes": "Unnamed ramp in OpenStreetMap. Confirm the access is public before you park."
+    "notes": "Lower-river ramp above Bluff City."
    },
    "geometry": {
     "type": "Point",
