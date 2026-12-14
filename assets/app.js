@@ -35,6 +35,19 @@
     return m;
   });
 
+  const shopMarkers = (window.FLY_SHOPS || []).map(s => {
+    const icon = L.divIcon({ className: "pin-wrap", iconSize: [28, 28], iconAnchor: [14, 14],
+      html: `<div class="pin shop">S</div>` });
+    const m = L.marker([s.lat, s.lon], { icon }).bindPopup(
+      `<div class="popup"><span class="tag shop">Fly shop</span>` +
+      `<p><b>${s.name}</b></p><p class="type">${s.address} &middot; ${s.phone}</p>` +
+      `<p>About ${s.drive_min} min (${s.drive_mi} mi) from Camp Stonefly.</p><p>${s.notes}</p>` +
+      `<p><a href="https://www.google.com/maps/dir/?api=1&destination=${s.lat},${s.lon}" target="_blank" rel="noopener">Directions &rarr;</a></p></div>`
+    );
+    m.addTo(map);
+    return m;
+  });
+
   const list = document.getElementById("list");
   function render(river) {
     list.innerHTML = "";
