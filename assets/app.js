@@ -1,6 +1,6 @@
 (function () {
   const COLORS = { wade: "#c8553d", parking: "#6c757d", ramp: "#2b7a9b", bridge: "#8a6d3b", public: "#3f8f5f" };
-  const RIVER_COLORS = { soho: "#2b7a9b", watauga: "#3f8f5f" };
+  const RIVER_COLORS = { soho: "#0d6e5f", watauga: "#a44d16" };
   const RIVER_NAMES = { soho: "South Holston", watauga: "Watauga" };
   const TYPE_NAMES = { wade: "Prime wade access", parking: "Parking", ramp: "Ramp", bridge: "Bridge", public: "Public bank" };
   const CONFIDENCE = { mapped: "Location named in OpenStreetMap.", sourced: "Named in public access listings; location matches the OpenStreetMap ramp.", inferred: "Name inferred from location. Confirm on site.", unnamed: "Unnamed in OpenStreetMap. Confirm it is public before you park." };
@@ -20,14 +20,15 @@
   }
 
   const gmaps = p => `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`;
+  const counters = {};
+  for (const p of window.ACCESS_POINTS) { counters[p.river] = (counters[p.river] || 0) + 1; p.num = counters[p.river]; }
   const markers = window.ACCESS_POINTS.map(p => {
     const solid = p.confidence === "mapped" || p.confidence === "sourced";
-    const m = L.circleMarker([p.lat, p.lon], {
-      radius: p.type === "wade" ? 9 : 7, color: COLORS[p.type], weight: 3,
-      fillColor: COLORS[p.type], fillOpacity: solid ? 0.9 : 0.15
-    }).bindPopup(
-      `<div class="popup"><span class="tag">${RIVER_NAMES[p.river]} &middot; ${TYPE_NAMES[p.type]}</span>` +
-      `<p><b>${p.name}</b></p><p>${p.notes}</p><p class="tag">${CONFIDENCE[p.confidence]}</p>${REMIND(p)}` +
+    const icon = L.divIcon({ className: "pin-wrap", iconSize: [28, 28], iconAnchor: [14, 14],
+      html: `<div class="pin ${p.river}${solid ? "" : " hollow"}">${p.num}</div>` });
+    const m = L.marker([p.lat, p.lon], { icon }).bindPopup(
+      `<div class="popup"><span class="tag ${p.river}">${RIVER_NAMES[p.river]} &middot; #${p.num} downstream</span>` +
+      `<p><b>${p.name}</b></p><p class="type">${TYPE_NAMES[p.type]}</p><p>${p.notes}</p><p class="type">${CONFIDENCE[p.confidence]}</p>${REMIND(p)}` +
       `<p><a href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}" target="_blank" rel="noopener">Directions &rarr;</a> &nbsp; <a href="${gmaps(p)}" target="_blank" rel="noopener">View in Google Maps</a></p></div>`
     );
     m.point = p;
@@ -49,7 +50,7 @@
       for (const m of markers.filter(m => m.point.river === r)) {
         m.addTo(map); shown.push(m);
         const li = document.createElement("li");
-        li.innerHTML = `<b><i class="dot ${m.point.type}"></i>${m.point.name}</b><small>${TYPE_NAMES[m.point.type]}</small><span class="note">${m.point.notes} ${CONFIDENCE[m.point.confidence]}</span>`;
+        li.innerHTML = `<b><span class="num ${m.point.river}">${m.point.num}</span>${m.point.name}</b><small>${TYPE_NAMES[m.point.type]} &middot; <span class="coords">${m.point.lat}, ${m.point.lon}</span></small><span class="note">${m.point.notes} ${CONFIDENCE[m.point.confidence]}</span>`;
         li.onclick = () => { map.setView(m.getLatLng(), 15); m.openPopup(); };
         list.appendChild(li);
       }
