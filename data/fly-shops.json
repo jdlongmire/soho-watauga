@@ -68,7 +68,7 @@
   "phone": "423-573-5668",
   "drive_min": 34,
   "drive_mi": 26.6,
-  "band": "beyond",
+  "band": "within",
   "notes": "Fly shop with a deli and taproom on Hickory Tree Road, on the way up to the upper South Holston."
  },
  {
@@ -80,7 +80,19 @@
   "phone": "423-878-2822",
   "drive_min": 37,
   "drive_mi": 24.4,
-  "band": "beyond",
+  "band": "within",
   "notes": "The river's own shop at Emmett Bridge, run by Matt Champion (named in the Wild Bearings Outdoors video). The stop to make when already up at the dam. Hours: Mon to Sat 8 AM to 5 PM."
+ },
+ {
+  "name": "Mountain Sports Ltd",
+  "town": "Bristol, VA",
+  "address": "1061 Commonwealth Ave, Bristol, VA 24201",
+  "lat": 36.6081,
+  "lon": -82.19292,
+  "phone": "276-466-8988",
+  "drive_min": 40,
+  "drive_mi": 26.3,
+  "band": "within",
+  "notes": "Orvis-endorsed fly shop inside a family outdoor store open since 1981; the fly shop is run by Jimmy Cheers. In 2026 the store announced it is closing after 45 years, with no final date set: call ahead to confirm it is still open."
  }
 ]
