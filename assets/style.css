@@ -131,3 +131,27 @@ i.wade { background: #4caf7a; } i.settling { background: #f2c14e; } i.gen { back
   .warning { background: #3a2410; color: #f6cf9f; } .gen-notice { background: #3a2410; color: #f6cf9f; }
   .pin.hollow { color: #e4ede8; border-color: #e4ede8; }
 }
+
+/* Sidebar + Drift (2026-12-14) */
+.layout { display: grid; grid-template-columns: 230px 1fr; gap: 22px; align-items: start; }
+.sidenav { position: sticky; top: 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px 18px; margin-top: 24px; }
+.sidenav h2 { margin: 0 0 8px; font-size: 19px; }
+.sidenav-links a { display: block; padding: 6px 0; color: var(--river); text-decoration: none; font-weight: 600; font-size: 15px; }
+.sidenav-links a:hover { text-decoration: underline; }
+.sidenav-toggle { display: none; }
+.drift { margin: 28px 0; background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 22px 24px; border-top: 5px solid var(--river); }
+.drift h2 { margin-top: 0; }
+.drift ul { margin: 6px 0 14px; padding-left: 20px; }
+.drift li { margin-bottom: 6px; font-size: 15px; }
+.drift .cards > div { box-shadow: none; padding: 0 6px; }
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; }
+  .sidenav { position: static; margin-top: 16px; padding: 10px 14px; }
+  .sidenav h2 { display: none; }
+  .sidenav-toggle { display: block; width: 100%; background: transparent; border: 0; font: 700 16px var(--serif); color: var(--ink); text-align: left; padding: 6px 0; cursor: pointer; }
+  .sidenav-toggle::after { content: " +"; }
+  .sidenav.open .sidenav-toggle::after { content: " -"; }
+  .sidenav-links { display: none; }
+  .sidenav.open .sidenav-links { display: block; }
+}
+@media (prefers-color-scheme: dark) { .drift { background: var(--card); } }
