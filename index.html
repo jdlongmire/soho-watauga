@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SoHo &amp; Watauga Wade Guide</title>
+<meta name="description" content="Wade-fishing access guide for the South Holston and Watauga tailwaters in northeast Tennessee.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Northeast Tennessee tailwaters</p>
+    <h1>South Holston &amp; Watauga<br><span>Wade Access Guide</span></h1>
+    <p class="lede">Where to park, where to step in, and what to check before you go, for the upper reaches of two of the Southeast's best trout tailwaters.</p>
+    <div class="stats">
+      <div><b>2</b><span>tailwaters</span></div>
+      <div><b>18</b><span>mapped access points</span></div>
+      <div><b>No generation</b><span>the only safe time to wade</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="warning" aria-label="Safety">
+    <strong>Wade only when TVA is not generating.</strong>
+    Both rivers rise fast and without much warning once the turbines start. Check the release schedule for
+    <a href="https://www.tva.com/environment/lake-levels/south-holston">South Holston</a> and
+    <a href="https://www.tva.com/environment/lake-levels/wilbur">Wilbur</a> on the day, and know your exit.
+  </section>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-river="all" class="active">Both rivers</button>
+    <button role="tab" data-river="soho">South Holston</button>
+    <button role="tab" data-river="watauga">Watauga</button>
+  </nav>
+
+  <section class="mapgrid">
+    <div id="map" aria-label="Map of access points"></div>
+    <aside>
+      <div class="legend">
+        <span><i class="dot wade"></i>Prime wade access</span>
+        <span><i class="dot parking"></i>Parking</span>
+        <span><i class="dot ramp"></i>Ramp</span>
+        <span><i class="dot bridge"></i>Bridge</span>
+        <span><i class="dot public"></i>Public bank</span>
+        <span><i class="dot hollow"></i>Name or access not confirmed</span>
+      </div>
+      <ol id="list"></ol>
+    </aside>
+  </section>
+
+  <section class="rivers">
+    <article id="soho-guide">
+      <h2>South Holston</h2>
+      <p class="sub">South Holston Dam to Bluff City, about 14 river miles</p>
+      <p>The upper river is the reason to come. Start at <b>Osceola Island</b>: the footbridge puts you on the island trails and the riffles below the weir, and on a no-generation day most of the river is wadeable and easy to cross. The <b>TVA dam reservation</b> and the undeveloped recreation area below the weir are public bank.</p>
+      <p>Downstream, <b>Hickory Tree Rd</b> opens long flats that wade well at low water. Further down, the river is mostly reached from ramps and bridges and suits floating more than walking.</p>
+      <h3>Seasons</h3>
+      <p>Midges fish year round. Sulphurs are the signature hatch from late spring into fall, and blue-winged olives come on in cooler, overcast weather.</p>
+      <p class="callout"><b>Spawning closures, Nov 1 to Jan 31.</b> TWRA closes marked spawning areas on the upper river for the brown trout spawn. They are posted on the bank. Check the current <a href="https://www.tn.gov/twra/fishing/trout-fishing.html">TWRA trout regulations</a> before you go.</p>
+    </article>
+    <article id="watauga-guide">
+      <h2>Watauga</h2>
+      <p class="sub">Wilbur Dam to Elizabethton and the Quality Zone</p>
+      <p>The water from <b>Wilbur Dam</b> down to <b>Siam</b> holds the biggest fish and has the most walk-in wading, with TVA angler parking right below the dam. Around <b>Hunter</b> there is a TWRA access and a lot of roadside water that is usually walkable.</p>
+      <p>Below Elizabethton, <b>Smalling Rd</b> marks the top of TVA's 2.5-mile <b>Quality Trout Zone</b>. The <b>Watauga River Bluffs</b> State Natural Area trail was built to get wading anglers into it.</p>
+      <h3>Seasons</h3>
+      <p>The spring caddis hatch is the Watauga's headline event. Blue-winged olives and sulphurs fill in around it, and midges carry the winter.</p>
+      <p class="callout"><b>Not wade-friendly under generation.</b> Wilbur releases change the river quickly. Wade only on posted no-generation windows.</p>
+    </article>
+  </section>
+
+  <section class="cards">
+    <div>
+      <h3>Take it on the water</h3>
+      <p>Import the pins into Google My Maps (Create map, then Import) or any GPS app.</p>
+      <p><a class="btn" href="downloads/soho-watauga-access.kml" download>KML for Google My Maps</a>
+         <a class="btn ghost" href="downloads/soho-watauga-access.gpx" download>GPX</a></p>
+    </div>
+    <div>
+      <h3>Private land</h3>
+      <p>Several parking lots near these rivers are private or customer-only. Stick to TVA, TWRA, state and bridge accesses unless the land is posted public. Hollow markers mean the name or the public status still needs confirming on site.</p>
+    </div>
+  </section>
+
+  <section class="sources">
+    <h3>Sources</h3>
+    <ul>
+      <li>Access point positions and river lines: &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL), queried December 2026.</li>
+      <li><a href="https://fishingreports.orvis.com/southeast/tennessee/south-holston-river">Orvis: South Holston River</a> &middot; <a href="https://fishingreports.orvis.com/southeast/tennessee/watauga-river">Orvis: Watauga River</a></li>
+      <li><a href="https://norrik.com/south-holston-river-fly-fishing-maps-float-routes-and-access-points/">Norrik: South Holston maps and access points</a></li>
+      <li><a href="https://kenlockwood.tu.org/blog-posts/100-best-watauga-river">Trout Unlimited, 100 Best: Watauga River</a></li>
+      <li><a href="https://www.tn.gov/content/dam/tn/twra/documents/fishing/trout/Wilbur-Tailwater-Trout-Fishery-Management-Plan.pdf">TWRA Wilbur Tailwater Trout Fishery Management Plan</a></li>
+    </ul>
+    <p class="fine">Positions are taken from OpenStreetMap and haven't all been checked on the ground. Conditions, access and regulations change. Confirm on site and with TWRA.</p>
+  </section>
+</main>
+
+<footer class="wrap">Human-Curated, AI-Enabled (HCAE)</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

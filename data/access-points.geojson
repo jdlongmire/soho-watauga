@@ -1,0 +1,311 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "soho",
+    "name": "Osceola Island footbridge",
+    "type": "wade",
+    "confidence": "mapped",
+    "notes": "Way onto the island trails and the riffles below the weir. The best wade water on the upper river."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.1099,
+     36.525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "soho",
+    "name": "Weir parking, Holston View Dam Rd",
+    "type": "parking",
+    "confidence": "mapped",
+    "notes": "Parking on the weir side. The Holston View Dam Rd bridge is just downstream."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.1159,
+     36.5275
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "soho",
+    "name": "South Holston Dam parking and ramp",
+    "type": "ramp",
+    "confidence": "mapped",
+    "notes": "Inside the TVA South Holston Dam Reservation, which is public land. Water between the dam and the weir."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.103,
+     36.5214
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "soho",
+    "name": "TVA undeveloped recreation area",
+    "type": "public",
+    "confidence": "mapped",
+    "notes": "Public TVA bank below the weir."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.111,
+     36.5213
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "soho",
+    "name": "Hickory Tree Rd (SR 44) bridge",
+    "type": "bridge",
+    "confidence": "mapped",
+    "notes": "First road crossing below the weir. Long flats that wade well at low water."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.1362,
+     36.516
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "soho",
+    "name": "Ramp between Hickory Tree and Weaver Pike",
+    "type": "ramp",
+    "confidence": "unnamed",
+    "notes": "Unnamed ramp in OpenStreetMap. Confirm the access is public before you park."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.1618,
+     36.4976
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "soho",
+    "name": "Weaver Pike / Old Weaver Pike bridges",
+    "type": "bridge",
+    "confidence": "mapped",
+    "notes": "Mid-river crossings."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.198,
+     36.486
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "soho",
+    "name": "Lower-river ramp",
+    "type": "ramp",
+    "confidence": "unnamed",
+    "notes": "Unnamed ramp in OpenStreetMap. Confirm the access is public before you park."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.2251,
+     36.464
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "soho",
+    "name": "Bluff City ramp",
+    "type": "ramp",
+    "confidence": "mapped",
+    "notes": "Bottom of the tailwater. Mostly a float take-out."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.2641,
+     36.4766
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "watauga",
+    "name": "Wilbur Dam TVA angler parking",
+    "type": "wade",
+    "confidence": "mapped",
+    "notes": "TVA angler access right below Wilbur Dam. Big fish from here down to Siam."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.1281,
+     36.3423
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "watauga",
+    "name": "Wilbur Dam Rd angler parking",
+    "type": "parking",
+    "confidence": "mapped",
+    "notes": "Second lot, by the Wilbur Dam Rd bridge."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.1162,
+     36.3396
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "watauga",
+    "name": "Siam Bridge (likely)",
+    "type": "wade",
+    "confidence": "inferred",
+    "notes": "A Wilbur Dam Rd crossing with no name in OpenStreetMap. Very likely Siam Bridge, a popular wade access."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.1545,
+     36.351
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "watauga",
+    "name": "Hunter area, Broad St crossing",
+    "type": "wade",
+    "confidence": "inferred",
+    "notes": "TWRA access plus a lot of informal roadside wading. The Hunter name is inferred from location. Some nearby lots are private."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.1687,
+     36.3682
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "watauga",
+    "name": "US 19E bridge, Elizabethton",
+    "type": "bridge",
+    "confidence": "mapped",
+    "notes": "In-town crossing."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.2068,
+     36.3548
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "watauga",
+    "name": "Old Bristol Hwy bridge and ramp",
+    "type": "ramp",
+    "confidence": "mapped",
+    "notes": "In-town ramp by David McQueen Riverside Park."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.2234,
+     36.3565
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "watauga",
+    "name": "Sycamore Shoals State Historic Area",
+    "type": "public",
+    "confidence": "mapped",
+    "notes": "State park bank with parking."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.2538,
+     36.3439
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "watauga",
+    "name": "Smalling Rd bridge",
+    "type": "wade",
+    "confidence": "mapped",
+    "notes": "Top of TVA's 2.5-mile Quality Trout Zone."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.283,
+     36.3459
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "river": "watauga",
+    "name": "Watauga River Bluffs SNA parking",
+    "type": "wade",
+    "confidence": "mapped",
+    "notes": "Trail connector built for wading anglers in the Quality Zone."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.2979,
+     36.365
+    ]
+   }
+  }
+ ]
+}
