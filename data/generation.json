@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T14:07+00:00",
+ "generated_utc": "2026-12-14T14:37+00:00",
  "rules": {
   "daylight_est": [
    7,
@@ -15,8 +15,8 @@
    "buffer_note": "3 hours after generation stops before wading. TVA publishes no travel times for this river, so this is a cautious allowance; lower sections lag longer.",
    "latest": {
     "day": "12/14/2026",
-    "time": "8 AM EST",
-    "cfs": "1,507"
+    "time": "9 AM EST",
+    "cfs": "1,502"
    },
    "forecast": [
     {
@@ -84,28 +84,28 @@
       },
       {
        "hour": 9,
-       "generators": "1",
-       "status": "gen"
+       "generators": "0",
+       "status": "settling"
       },
       {
        "hour": 10,
-       "generators": "1",
-       "status": "gen"
+       "generators": "0",
+       "status": "settling"
       },
       {
        "hour": 11,
-       "generators": "1",
-       "status": "gen"
+       "generators": "0",
+       "status": "settling"
       },
       {
        "hour": 12,
-       "generators": "1",
-       "status": "gen"
+       "generators": "0",
+       "status": "wade"
       },
       {
        "hour": 13,
-       "generators": "1",
-       "status": "gen"
+       "generators": "0",
+       "status": "wade"
       },
       {
        "hour": 14,
@@ -158,8 +158,13 @@
        "status": "gen"
       }
      ],
-     "windows": [],
-     "verdict": "no"
+     "windows": [
+      [
+       12,
+       14
+      ]
+     ],
+     "verdict": "short"
     },
     {
      "date": "2026-12-15",
