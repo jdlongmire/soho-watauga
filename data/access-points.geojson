@@ -25,7 +25,7 @@
     "name": "Weir parking, Holston View Dam Rd",
     "type": "parking",
     "confidence": "mapped",
-    "notes": "Parking on the weir side. The Holston View Dam Rd bridge is just downstream."
+    "notes": "Parking on the weir side. The Holston View Dam Rd bridge, listed as Emmett Bridge access, is just downstream."
    },
    "geometry": {
     "type": "Point",
@@ -76,7 +76,7 @@
     "name": "Hickory Tree Rd (SR 44) bridge",
     "type": "bridge",
     "confidence": "mapped",
-    "notes": "First road crossing below the weir. Long flats that wade well at low water."
+    "notes": "First road crossing below the weir. Long flats that wade well at low water. Nov 1 to Jan 31, the river from this bridge upstream to Bottom Creek is closed to all fishing (TWRA spawning area)."
    },
    "geometry": {
     "type": "Point",
@@ -90,10 +90,10 @@
    "type": "Feature",
    "properties": {
     "river": "soho",
-    "name": "Ramp between Hickory Tree and Weaver Pike",
+    "name": "Big Springs access",
     "type": "ramp",
-    "confidence": "unnamed",
-    "notes": "Mid-river ramp between the Hickory Tree and Weaver Pike crossings."
+    "confidence": "sourced",
+    "notes": "Public ramp and parking between the Hickory Tree and Weaver Pike crossings."
    },
    "geometry": {
     "type": "Point",
@@ -110,7 +110,7 @@
     "name": "Weaver Pike / Old Weaver Pike bridges",
     "type": "bridge",
     "confidence": "mapped",
-    "notes": "Mid-river crossings."
+    "notes": "Mid-river crossings. Nov 1 to Jan 31, TWRA closes Boy's Island (the first island below Weaver Pike Bridge) up to the top of the first island above Webb Road Bridge. It is posted on the bank."
    },
    "geometry": {
     "type": "Point",
@@ -124,10 +124,10 @@
    "type": "Feature",
    "properties": {
     "river": "soho",
-    "name": "Lower-river ramp",
+    "name": "J. Forrest Thomas Access Area",
     "type": "ramp",
-    "confidence": "unnamed",
-    "notes": "Lower-river ramp above Bluff City."
+    "confidence": "sourced",
+    "notes": "Public ramp on the lower river above Bluff City."
    },
    "geometry": {
     "type": "Point",

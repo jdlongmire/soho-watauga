@@ -15,6 +15,7 @@ rivers = {"soho": "South Holston", "watauga": "Watauga"}
 TYPE_NAMES = {"wade": "Prime wade access", "parking": "Parking", "ramp": "Ramp",
               "bridge": "Bridge access", "public": "Public bank"}
 STATUS = {"mapped": "Location named in OpenStreetMap.",
+          "sourced": "Named in public access listings; location matches the OpenStreetMap ramp.",
           "inferred": "Name inferred from location. Confirm on site.",
           "unnamed": "Unnamed in OpenStreetMap. Confirm it is public before you park."}
 ICONS = {"wade": "red", "parking": "wht", "ramp": "blu", "bridge": "ylw", "public": "grn"}

@@ -3,7 +3,7 @@
   const RIVER_COLORS = { soho: "#2b7a9b", watauga: "#3f8f5f" };
   const RIVER_NAMES = { soho: "South Holston", watauga: "Watauga" };
   const TYPE_NAMES = { wade: "Prime wade access", parking: "Parking", ramp: "Ramp", bridge: "Bridge", public: "Public bank" };
-  const CONFIDENCE = { mapped: "Location named in OpenStreetMap.", inferred: "Name inferred from location. Confirm on site.", unnamed: "Unnamed in OpenStreetMap. Confirm it is public before you park." };
+  const CONFIDENCE = { mapped: "Location named in OpenStreetMap.", sourced: "Named in public access listings; location matches the OpenStreetMap ramp.", inferred: "Name inferred from location. Confirm on site.", unnamed: "Unnamed in OpenStreetMap. Confirm it is public before you park." };
   const REMIND = p => (p.type === "wade" || p.type === "public") ? `<p class="remind">Wade only when TVA is not generating.</p>` : "";
 
   const map = L.map("map", { scrollWheelZoom: false }).setView([36.43, -82.2], 11);
@@ -21,7 +21,7 @@
 
   const gmaps = p => `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`;
   const markers = window.ACCESS_POINTS.map(p => {
-    const solid = p.confidence === "mapped";
+    const solid = p.confidence === "mapped" || p.confidence === "sourced";
     const m = L.circleMarker([p.lat, p.lon], {
       radius: p.type === "wade" ? 9 : 7, color: COLORS[p.type], weight: 3,
       fillColor: COLORS[p.type], fillOpacity: solid ? 0.9 : 0.15

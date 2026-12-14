@@ -8,7 +8,7 @@ Wade only when TVA is not generating.
 
 Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.525,-82.1099</description><Point><coordinates>-82.1099,36.525,0</coordinates></Point></Placemark><Placemark><name>Weir parking, Holston View Dam Rd</name><styleUrl>#parking</styleUrl><description>Parking.
 
-Parking on the weir side. The Holston View Dam Rd bridge is just downstream.
+Parking on the weir side. The Holston View Dam Rd bridge, listed as Emmett Bridge access, is just downstream.
 
 Location named in OpenStreetMap.
 
@@ -28,27 +28,27 @@ Wade only when TVA is not generating.
 
 Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.5213,-82.111</description><Point><coordinates>-82.111,36.5213,0</coordinates></Point></Placemark><Placemark><name>Hickory Tree Rd (SR 44) bridge</name><styleUrl>#bridge</styleUrl><description>Bridge access.
 
-First road crossing below the weir. Long flats that wade well at low water.
+First road crossing below the weir. Long flats that wade well at low water. Nov 1 to Jan 31, the river from this bridge upstream to Bottom Creek is closed to all fishing (TWRA spawning area).
 
 Location named in OpenStreetMap.
 
-Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.516,-82.1362</description><Point><coordinates>-82.1362,36.516,0</coordinates></Point></Placemark><Placemark><name>Ramp between Hickory Tree and Weaver Pike</name><styleUrl>#ramp</styleUrl><description>Ramp.
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.516,-82.1362</description><Point><coordinates>-82.1362,36.516,0</coordinates></Point></Placemark><Placemark><name>Big Springs access</name><styleUrl>#ramp</styleUrl><description>Ramp.
 
-Mid-river ramp between the Hickory Tree and Weaver Pike crossings.
+Public ramp and parking between the Hickory Tree and Weaver Pike crossings.
 
-Unnamed in OpenStreetMap. Confirm it is public before you park.
+Named in public access listings; location matches the OpenStreetMap ramp.
 
 Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.4976,-82.1618</description><Point><coordinates>-82.1618,36.4976,0</coordinates></Point></Placemark><Placemark><name>Weaver Pike / Old Weaver Pike bridges</name><styleUrl>#bridge</styleUrl><description>Bridge access.
 
-Mid-river crossings.
+Mid-river crossings. Nov 1 to Jan 31, TWRA closes Boy's Island (the first island below Weaver Pike Bridge) up to the top of the first island above Webb Road Bridge. It is posted on the bank.
 
 Location named in OpenStreetMap.
 
-Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.486,-82.198</description><Point><coordinates>-82.198,36.486,0</coordinates></Point></Placemark><Placemark><name>Lower-river ramp</name><styleUrl>#ramp</styleUrl><description>Ramp.
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.486,-82.198</description><Point><coordinates>-82.198,36.486,0</coordinates></Point></Placemark><Placemark><name>J. Forrest Thomas Access Area</name><styleUrl>#ramp</styleUrl><description>Ramp.
 
-Lower-river ramp above Bluff City.
+Public ramp on the lower river above Bluff City.
 
-Unnamed in OpenStreetMap. Confirm it is public before you park.
+Named in public access listings; location matches the OpenStreetMap ramp.
 
 Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.464,-82.2251</description><Point><coordinates>-82.2251,36.464,0</coordinates></Point></Placemark><Placemark><name>Bluff City ramp</name><styleUrl>#ramp</styleUrl><description>Ramp.
 
