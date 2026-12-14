@@ -27,7 +27,7 @@
     }).bindPopup(
       `<div class="popup"><span class="tag">${RIVER_NAMES[p.river]} &middot; ${TYPE_NAMES[p.type]}</span>` +
       `<p><b>${p.name}</b></p><p>${p.notes}</p><p class="tag">${CONFIDENCE[p.confidence]}</p>` +
-      `<p><a href="${gmaps(p)}" target="_blank" rel="noopener">Open in Google Maps &rarr;</a></p></div>`
+      `<p><a href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}" target="_blank" rel="noopener">Directions &rarr;</a> &nbsp; <a href="${gmaps(p)}" target="_blank" rel="noopener">View in Google Maps</a></p></div>`
     );
     m.point = p;
     return m;

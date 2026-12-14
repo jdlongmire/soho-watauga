@@ -61,3 +61,7 @@ footer { padding: 18px 20px 40px; color: var(--muted); font-size: 13px; }
   .mapgrid, .rivers, .cards { grid-template-columns: 1fr; }
   #map { height: 420px; } aside { max-height: none; }
 }
+
+.maplink { display: inline-block; background: #fff; color: #0f3443; font-weight: 600; text-decoration: none;
+  padding: 10px 18px; border-radius: 999px; margin-bottom: 22px; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+.maplink:hover { background: #f6f3ec; }
