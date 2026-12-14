@@ -15,7 +15,16 @@
     "lon": -82.1159,
     "type": "parking",
     "confidence": "mapped",
-    "notes": "Parking on the weir side. The Holston View Dam Rd bridge, listed as Emmett Bridge access, is just downstream."
+    "notes": "Parking on the weir side. Emmett Bridge access is just downstream."
+  },
+  {
+    "river": "soho",
+    "name": "Emmett Bridge access",
+    "lat": 36.527289,
+    "lon": -82.1132652,
+    "type": "ramp",
+    "confidence": "mapped",
+    "notes": "TWRA access and ramp at the Holston View Dam Rd bridge, just below the weir. TWRA river mile 0.76."
   },
   {
     "river": "soho",
@@ -47,11 +56,11 @@
   {
     "river": "soho",
     "name": "Big Springs access",
-    "lat": 36.4976,
-    "lon": -82.1618,
+    "lat": 36.4976107,
+    "lon": -82.1618909,
     "type": "ramp",
-    "confidence": "sourced",
-    "notes": "Public ramp and parking between the Hickory Tree and Weaver Pike crossings."
+    "confidence": "mapped",
+    "notes": "Public ramp and parking between the Hickory Tree and Weaver Pike crossings. TWRA river mile 7.23."
   },
   {
     "river": "soho",
@@ -65,11 +74,11 @@
   {
     "river": "soho",
     "name": "J. Forrest Thomas Access Area",
-    "lat": 36.464,
-    "lon": -82.2251,
+    "lat": 36.4641171,
+    "lon": -82.2252066,
     "type": "ramp",
-    "confidence": "sourced",
-    "notes": "Public ramp on the lower river above Bluff City."
+    "confidence": "mapped",
+    "notes": "Public ramp on the lower river above Bluff City. TWRA river mile 12.1."
   },
   {
     "river": "soho",

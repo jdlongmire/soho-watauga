@@ -8,11 +8,17 @@ Wade only when TVA is not generating.
 
 Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.525,-82.1099</description><Point><coordinates>-82.1099,36.525,0</coordinates></Point></Placemark><Placemark><name>Weir parking, Holston View Dam Rd</name><styleUrl>#parking</styleUrl><description>Parking.
 
-Parking on the weir side. The Holston View Dam Rd bridge, listed as Emmett Bridge access, is just downstream.
+Parking on the weir side. Emmett Bridge access is just downstream.
 
 Location named in OpenStreetMap.
 
-Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.5275,-82.1159</description><Point><coordinates>-82.1159,36.5275,0</coordinates></Point></Placemark><Placemark><name>South Holston Dam parking and ramp</name><styleUrl>#ramp</styleUrl><description>Ramp.
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.5275,-82.1159</description><Point><coordinates>-82.1159,36.5275,0</coordinates></Point></Placemark><Placemark><name>Emmett Bridge access</name><styleUrl>#ramp</styleUrl><description>Ramp.
+
+TWRA access and ramp at the Holston View Dam Rd bridge, just below the weir. TWRA river mile 0.76.
+
+Location named in OpenStreetMap.
+
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.527289,-82.1132652</description><Point><coordinates>-82.1132652,36.527289,0</coordinates></Point></Placemark><Placemark><name>South Holston Dam parking and ramp</name><styleUrl>#ramp</styleUrl><description>Ramp.
 
 Inside the TVA South Holston Dam Reservation, which is public land. Water between the dam and the weir.
 
@@ -34,11 +40,11 @@ Location named in OpenStreetMap.
 
 Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.516,-82.1362</description><Point><coordinates>-82.1362,36.516,0</coordinates></Point></Placemark><Placemark><name>Big Springs access</name><styleUrl>#ramp</styleUrl><description>Ramp.
 
-Public ramp and parking between the Hickory Tree and Weaver Pike crossings.
+Public ramp and parking between the Hickory Tree and Weaver Pike crossings. TWRA river mile 7.23.
 
-Named in public access listings; location matches the OpenStreetMap ramp.
+Location named in OpenStreetMap.
 
-Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.4976,-82.1618</description><Point><coordinates>-82.1618,36.4976,0</coordinates></Point></Placemark><Placemark><name>Weaver Pike / Old Weaver Pike bridges</name><styleUrl>#bridge</styleUrl><description>Bridge access.
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.4976107,-82.1618909</description><Point><coordinates>-82.1618909,36.4976107,0</coordinates></Point></Placemark><Placemark><name>Weaver Pike / Old Weaver Pike bridges</name><styleUrl>#bridge</styleUrl><description>Bridge access.
 
 Mid-river crossings. Nov 1 to Jan 31, TWRA closes Boy's Island (the first island below Weaver Pike Bridge) up to the top of the first island above Webb Road Bridge. It is posted on the bank.
 
@@ -46,11 +52,11 @@ Location named in OpenStreetMap.
 
 Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.486,-82.198</description><Point><coordinates>-82.198,36.486,0</coordinates></Point></Placemark><Placemark><name>J. Forrest Thomas Access Area</name><styleUrl>#ramp</styleUrl><description>Ramp.
 
-Public ramp on the lower river above Bluff City.
+Public ramp on the lower river above Bluff City. TWRA river mile 12.1.
 
-Named in public access listings; location matches the OpenStreetMap ramp.
+Location named in OpenStreetMap.
 
-Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.464,-82.2251</description><Point><coordinates>-82.2251,36.464,0</coordinates></Point></Placemark><Placemark><name>Bluff City ramp</name><styleUrl>#ramp</styleUrl><description>Ramp.
+Directions: https://www.google.com/maps/dir/?api=1&amp;destination=36.4641171,-82.2252066</description><Point><coordinates>-82.2252066,36.4641171,0</coordinates></Point></Placemark><Placemark><name>Bluff City ramp</name><styleUrl>#ramp</styleUrl><description>Ramp.
 
 Bottom of the tailwater. Mostly a float take-out.
 
