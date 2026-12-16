@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T15:37+00:00",
+ "generated_utc": "2026-12-16T16:37+00:00",
  "rules": {
   "daylight_est": [
    7,
@@ -15,21 +15,21 @@
    "buffer_note": "3 hours after generation stops before wading. TVA publishes no travel times for this river, so this is a cautious allowance; lower sections lag longer.",
    "latest": {
     "day": "12/16/2026",
-    "time": "10 AM EST",
-    "cfs": "2,209"
+    "time": "11 AM EST",
+    "cfs": "2,214"
    },
    "forecast": [
     {
      "day": "12/16/2026",
-     "avg_outflow_cfs": "1,650"
+     "avg_outflow_cfs": "1,720"
     },
     {
      "day": "12/17/2026",
-     "avg_outflow_cfs": "1,650"
+     "avg_outflow_cfs": "1,628"
     },
     {
      "day": "12/18/2026",
-     "avg_outflow_cfs": "1,650"
+     "avg_outflow_cfs": "1,085"
     }
    ],
    "notice": "",
@@ -297,21 +297,21 @@
    "buffer_note": "2 hours after generation stops. Water from Wilbur takes roughly 45 minutes to reach Siam, 75 minutes to Hunter and about 2 hours to Elizabethton, so lower water stays high longer.",
    "latest": {
     "day": "12/16/2026",
-    "time": "10 AM EST",
+    "time": "11 AM EST",
     "cfs": "225"
    },
    "forecast": [
     {
      "day": "12/16/2026",
-     "avg_outflow_cfs": "340"
+     "avg_outflow_cfs": "280"
     },
     {
      "day": "12/17/2026",
-     "avg_outflow_cfs": "1,005"
+     "avg_outflow_cfs": "340"
     },
     {
      "day": "12/18/2026",
-     "avg_outflow_cfs": "1,670"
+     "avg_outflow_cfs": "340"
     }
    ],
    "notice": "Wilbur will be spilling 240 cfs until further notice.",
