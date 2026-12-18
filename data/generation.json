@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T14:07+00:00",
+ "generated_utc": "2026-12-18T15:37+00:00",
  "rules": {
   "daylight_est": [
    7,
@@ -15,8 +15,8 @@
    "buffer_note": "3 hours after generation stops before wading. TVA publishes no travel times for this river, so this is a cautious allowance; lower sections lag longer.",
    "latest": {
     "day": "12/18/2026",
-    "time": "8 AM EST",
-    "cfs": "2,209"
+    "time": "10 AM EST",
+    "cfs": "2,200"
    },
    "forecast": [
     {
@@ -302,8 +302,8 @@
    "buffer_note": "2 hours after generation stops. Water from Wilbur takes roughly 45 minutes to reach Siam, 75 minutes to Hunter and about 2 hours to Elizabethton, so lower water stays high longer.",
    "latest": {
     "day": "12/18/2026",
-    "time": "8 AM EST",
-    "cfs": "220"
+    "time": "10 AM EST",
+    "cfs": "225"
    },
    "forecast": [
     {
@@ -319,7 +319,7 @@
      "avg_outflow_cfs": "340"
     }
    ],
-   "notice": "Wilbur will be spilling 240 cfs until further notice.",
+   "notice": "Wilbur will begin generating on 12/18 at 1pm.Wilbur will be spilling 240 cfs until further notice.",
    "days": [
     {
      "date": "2026-12-18",
@@ -391,28 +391,28 @@
       },
       {
        "hour": 13,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 14,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 15,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 16,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 17,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 18,
@@ -421,34 +421,34 @@
       },
       {
        "hour": 19,
-       "generators": "0",
-       "status": "settling"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 20,
-       "generators": "0",
-       "status": "settling"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 21,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 22,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 23,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       }
      ],
      "windows": [
       [
        7,
-       18
+       13
       ]
      ],
      "verdict": "good"
@@ -458,8 +458,8 @@
      "hours": [
       {
        "hour": 0,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 1,
