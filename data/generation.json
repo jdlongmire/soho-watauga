@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19T01:07+00:00",
+ "generated_utc": "2026-12-19T02:37+00:00",
  "rules": {
   "daylight_est": [
    7,
@@ -15,21 +15,21 @@
    "buffer_note": "3 hours after generation stops before wading. TVA publishes no travel times for this river, so this is a cautious allowance; lower sections lag longer.",
    "latest": {
     "day": "12/18/2026",
-    "time": "7 PM EST",
-    "cfs": "2,167"
+    "time": "9 PM EST",
+    "cfs": "2,214"
    },
    "forecast": [
     {
      "day": "12/18/2026",
-     "avg_outflow_cfs": "1,102"
+     "avg_outflow_cfs": "1,095"
     },
     {
      "day": "12/19/2026",
-     "avg_outflow_cfs": "603"
+     "avg_outflow_cfs": "637"
     },
     {
      "day": "12/20/2026",
-     "avg_outflow_cfs": "603"
+     "avg_outflow_cfs": "600"
     }
    ],
    "notice": "",
@@ -434,21 +434,21 @@
    "buffer_note": "2 hours after generation stops. Water from Wilbur takes roughly 45 minutes to reach Siam, 75 minutes to Hunter and about 2 hours to Elizabethton, so lower water stays high longer.",
    "latest": {
     "day": "12/18/2026",
-    "time": "7 PM EST",
-    "cfs": "1,685"
+    "time": "9 PM EST",
+    "cfs": "235"
    },
    "forecast": [
     {
      "day": "12/18/2026",
-     "avg_outflow_cfs": "940"
+     "avg_outflow_cfs": "832"
     },
     {
      "day": "12/19/2026",
-     "avg_outflow_cfs": "1,660"
+     "avg_outflow_cfs": "1,565"
     },
     {
      "day": "12/20/2026",
-     "avg_outflow_cfs": "1,660"
+     "avg_outflow_cfs": "1,565"
     }
    ],
    "notice": "Wilbur will begin generating on 12/18 at 1pm.Wilbur will be spilling 240 cfs until further notice.",
@@ -615,8 +615,8 @@
       },
       {
        "hour": 5,
-       "generators": "2 or more",
-       "status": "gen"
+       "generators": "0",
+       "status": "settling"
       },
       {
        "hour": 6,
@@ -625,13 +625,13 @@
       },
       {
        "hour": 7,
-       "generators": "0",
-       "status": "settling"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 8,
-       "generators": "0",
-       "status": "settling"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 9,
@@ -685,8 +685,8 @@
       },
       {
        "hour": 19,
-       "generators": "0",
-       "status": "settling"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 20,
