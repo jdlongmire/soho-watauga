@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T04:37+00:00",
+ "generated_utc": "2026-12-20T05:07+00:00",
  "rules": {
   "daylight_est": [
    7,
@@ -20,22 +20,22 @@
    },
    "forecast": [
     {
-     "day": "12/19/2026",
-     "avg_outflow_cfs": "642"
-    },
-    {
      "day": "12/20/2026",
      "avg_outflow_cfs": "643"
     },
     {
      "day": "12/21/2026",
      "avg_outflow_cfs": "508"
+    },
+    {
+     "day": "12/22/2026",
+     "avg_outflow_cfs": "508"
     }
    ],
    "notice": "",
    "days": [
     {
-     "date": "2026-12-19",
+     "date": "2026-12-20",
      "hours": [
       {
        "hour": 0,
@@ -46,138 +46,6 @@
        "hour": 1,
        "generators": "0",
        "status": "wade"
-      },
-      {
-       "hour": 2,
-       "generators": "0",
-       "status": "wade"
-      },
-      {
-       "hour": 3,
-       "generators": "0",
-       "status": "wade"
-      },
-      {
-       "hour": 4,
-       "generators": "0",
-       "status": "wade"
-      },
-      {
-       "hour": 5,
-       "generators": "1",
-       "status": "gen"
-      },
-      {
-       "hour": 6,
-       "generators": "1",
-       "status": "gen"
-      },
-      {
-       "hour": 7,
-       "generators": "1",
-       "status": "gen"
-      },
-      {
-       "hour": 8,
-       "generators": "1",
-       "status": "gen"
-      },
-      {
-       "hour": 9,
-       "generators": "0",
-       "status": "settling"
-      },
-      {
-       "hour": 10,
-       "generators": "0",
-       "status": "settling"
-      },
-      {
-       "hour": 11,
-       "generators": "0",
-       "status": "settling"
-      },
-      {
-       "hour": 12,
-       "generators": "0",
-       "status": "wade"
-      },
-      {
-       "hour": 13,
-       "generators": "0",
-       "status": "wade"
-      },
-      {
-       "hour": 14,
-       "generators": "0",
-       "status": "wade"
-      },
-      {
-       "hour": 15,
-       "generators": "0",
-       "status": "wade"
-      },
-      {
-       "hour": 16,
-       "generators": "0",
-       "status": "wade"
-      },
-      {
-       "hour": 17,
-       "generators": "0",
-       "status": "wade"
-      },
-      {
-       "hour": 18,
-       "generators": "0",
-       "status": "wade"
-      },
-      {
-       "hour": 19,
-       "generators": "0",
-       "status": "wade"
-      },
-      {
-       "hour": 20,
-       "generators": "1",
-       "status": "gen"
-      },
-      {
-       "hour": 21,
-       "generators": "1",
-       "status": "gen"
-      },
-      {
-       "hour": 22,
-       "generators": "1",
-       "status": "gen"
-      },
-      {
-       "hour": 23,
-       "generators": "0",
-       "status": "settling"
-      }
-     ],
-     "windows": [
-      [
-       12,
-       18
-      ]
-     ],
-     "verdict": "good"
-    },
-    {
-     "date": "2026-12-20",
-     "hours": [
-      {
-       "hour": 0,
-       "generators": "0",
-       "status": "settling"
-      },
-      {
-       "hour": 1,
-       "generators": "0",
-       "status": "settling"
       },
       {
        "hour": 2,
@@ -435,13 +303,9 @@
    "latest": {
     "day": "12/19/2026",
     "time": "11 PM EST",
-    "cfs": "1,720"
+    "cfs": "1,719"
    },
    "forecast": [
-    {
-     "day": "12/19/2026",
-     "avg_outflow_cfs": "1,533"
-    },
     {
      "day": "12/20/2026",
      "avg_outflow_cfs": "1,533"
@@ -449,144 +313,21 @@
     {
      "day": "12/21/2026",
      "avg_outflow_cfs": "595"
+    },
+    {
+     "day": "12/22/2026",
+     "avg_outflow_cfs": "345"
     }
    ],
    "notice": "Wilbur will be spilling 240 cfs until further notice.",
    "days": [
     {
-     "date": "2026-12-19",
+     "date": "2026-12-20",
      "hours": [
       {
        "hour": 0,
        "generators": null,
        "status": "unknown"
-      },
-      {
-       "hour": 1,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 2,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 3,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 4,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 5,
-       "generators": "0",
-       "status": "settling"
-      },
-      {
-       "hour": 6,
-       "generators": "0",
-       "status": "settling"
-      },
-      {
-       "hour": 7,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 8,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 9,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 10,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 11,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 12,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 13,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 14,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 15,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 16,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 17,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 18,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 19,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 20,
-       "generators": "0",
-       "status": "settling"
-      },
-      {
-       "hour": 21,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 22,
-       "generators": "2 or more",
-       "status": "gen"
-      },
-      {
-       "hour": 23,
-       "generators": "2 or more",
-       "status": "gen"
-      }
-     ],
-     "windows": [],
-     "verdict": "no"
-    },
-    {
-     "date": "2026-12-20",
-     "hours": [
-      {
-       "hour": 0,
-       "generators": "2 or more",
-       "status": "gen"
       },
       {
        "hour": 1,
