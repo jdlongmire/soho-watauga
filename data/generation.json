@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T02:37+00:00",
+ "generated_utc": "2026-12-20T03:07+00:00",
  "rules": {
   "daylight_est": [
    7,
@@ -21,11 +21,11 @@
    "forecast": [
     {
      "day": "12/19/2026",
-     "avg_outflow_cfs": "640"
+     "avg_outflow_cfs": "642"
     },
     {
      "day": "12/20/2026",
-     "avg_outflow_cfs": "600"
+     "avg_outflow_cfs": "643"
     },
     {
      "day": "12/21/2026",
@@ -435,20 +435,20 @@
    "latest": {
     "day": "12/19/2026",
     "time": "9 PM EST",
-    "cfs": "245"
+    "cfs": "244"
    },
    "forecast": [
     {
      "day": "12/19/2026",
-     "avg_outflow_cfs": "1,567"
+     "avg_outflow_cfs": "1,533"
     },
     {
      "day": "12/20/2026",
-     "avg_outflow_cfs": "1,565"
+     "avg_outflow_cfs": "1,533"
     },
     {
      "day": "12/21/2026",
-     "avg_outflow_cfs": "585"
+     "avg_outflow_cfs": "595"
     }
    ],
    "notice": "Wilbur will be spilling 240 cfs until further notice.",
@@ -615,8 +615,8 @@
       },
       {
        "hour": 6,
-       "generators": "2 or more",
-       "status": "gen"
+       "generators": "0",
+       "status": "settling"
       },
       {
        "hour": 7,
