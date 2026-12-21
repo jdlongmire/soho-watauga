@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T12:37+00:00",
+ "generated_utc": "2026-12-21T13:07+00:00",
  "rules": {
   "daylight_est": [
    7,
@@ -361,105 +361,100 @@
       },
       {
        "hour": 7,
+       "generators": "0",
+       "status": "settling"
+      },
+      {
+       "hour": 8,
        "generators": "2 or more",
        "status": "gen"
       },
       {
-       "hour": 8,
-       "generators": "0",
-       "status": "settling"
-      },
-      {
        "hour": 9,
-       "generators": "0",
-       "status": "settling"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 10,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 11,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 12,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 13,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 14,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 15,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 16,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 17,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 18,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 19,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 20,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 21,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 22,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 23,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       }
      ],
-     "windows": [
-      [
-       10,
-       18
-      ]
-     ],
-     "verdict": "good"
+     "windows": [],
+     "verdict": "no"
     },
     {
      "date": "2026-12-22",
      "hours": [
       {
        "hour": 0,
-       "generators": "0",
-       "status": "wade"
+       "generators": "2 or more",
+       "status": "gen"
       },
       {
        "hour": 1,
