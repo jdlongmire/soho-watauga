@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T01:37+00:00",
+ "generated_utc": "2026-12-24T03:07+00:00",
  "rules": {
   "daylight_est": [
    7,
@@ -15,7 +15,7 @@
    "buffer_note": "3 hours after generation stops before wading. TVA publishes no travel times for this river, so this is a cautious allowance; lower sections lag longer.",
    "latest": {
     "day": "12/23/2026",
-    "time": "8 PM EST",
+    "time": "9 PM EST",
     "cfs": "10"
    },
    "forecast": [
@@ -438,8 +438,8 @@
    "buffer_note": "2 hours after generation stops. Water from Wilbur takes roughly 45 minutes to reach Siam, 75 minutes to Hunter and about 2 hours to Elizabethton, so lower water stays high longer.",
    "latest": {
     "day": "12/23/2026",
-    "time": "8 PM EST",
-    "cfs": "777"
+    "time": "9 PM EST",
+    "cfs": "215"
    },
    "forecast": [
     {
