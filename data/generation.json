@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T18:37+00:00",
+ "generated_utc": "2026-12-24T19:37+00:00",
  "rules": {
   "daylight_est": [
    7,
@@ -15,8 +15,8 @@
    "buffer_note": "3 hours after generation stops before wading. TVA publishes no travel times for this river, so this is a cautious allowance; lower sections lag longer.",
    "latest": {
     "day": "12/24/2026",
-    "time": "1 PM EST",
-    "cfs": "2,210"
+    "time": "2 PM EST",
+    "cfs": "2,220"
    },
    "forecast": [
     {
@@ -176,6 +176,138 @@
       },
       {
        "hour": 1,
+       "generators": "1",
+       "status": "gen"
+      },
+      {
+       "hour": 2,
+       "generators": "1",
+       "status": "gen"
+      },
+      {
+       "hour": 3,
+       "generators": "1",
+       "status": "gen"
+      },
+      {
+       "hour": 4,
+       "generators": "1",
+       "status": "gen"
+      },
+      {
+       "hour": 5,
+       "generators": "1",
+       "status": "gen"
+      },
+      {
+       "hour": 6,
+       "generators": "1",
+       "status": "gen"
+      },
+      {
+       "hour": 7,
+       "generators": "1",
+       "status": "gen"
+      },
+      {
+       "hour": 8,
+       "generators": "1",
+       "status": "gen"
+      },
+      {
+       "hour": 9,
+       "generators": "1",
+       "status": "gen"
+      },
+      {
+       "hour": 10,
+       "generators": "1",
+       "status": "gen"
+      },
+      {
+       "hour": 11,
+       "generators": "0",
+       "status": "settling"
+      },
+      {
+       "hour": 12,
+       "generators": "0",
+       "status": "settling"
+      },
+      {
+       "hour": 13,
+       "generators": "0",
+       "status": "settling"
+      },
+      {
+       "hour": 14,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 15,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 16,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 17,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 18,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 19,
+       "generators": "1",
+       "status": "gen"
+      },
+      {
+       "hour": 20,
+       "generators": "1",
+       "status": "gen"
+      },
+      {
+       "hour": 21,
+       "generators": "1",
+       "status": "gen"
+      },
+      {
+       "hour": 22,
+       "generators": "0",
+       "status": "settling"
+      },
+      {
+       "hour": 23,
+       "generators": "0",
+       "status": "settling"
+      }
+     ],
+     "windows": [
+      [
+       14,
+       18
+      ]
+     ],
+     "verdict": "good"
+    },
+    {
+     "date": "2026-12-26",
+     "hours": [
+      {
+       "hour": 0,
+       "generators": "0",
+       "status": "settling"
+      },
+      {
+       "hour": 1,
        "generators": null,
        "status": "unknown"
       },
@@ -302,7 +434,7 @@
    "buffer_note": "2 hours after generation stops. Water from Wilbur takes roughly 45 minutes to reach Siam, 75 minutes to Hunter and about 2 hours to Elizabethton, so lower water stays high longer.",
    "latest": {
     "day": "12/24/2026",
-    "time": "1 PM EST",
+    "time": "2 PM EST",
     "cfs": "220"
    },
    "forecast": [
@@ -455,6 +587,138 @@
     },
     {
      "date": "2026-12-25",
+     "hours": [
+      {
+       "hour": 0,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 1,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 2,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 3,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 4,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 5,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 6,
+       "generators": "2 or more",
+       "status": "gen"
+      },
+      {
+       "hour": 7,
+       "generators": "0",
+       "status": "settling"
+      },
+      {
+       "hour": 8,
+       "generators": "0",
+       "status": "settling"
+      },
+      {
+       "hour": 9,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 10,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 11,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 12,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 13,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 14,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 15,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 16,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 17,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 18,
+       "generators": "2 or more",
+       "status": "gen"
+      },
+      {
+       "hour": 19,
+       "generators": "0",
+       "status": "settling"
+      },
+      {
+       "hour": 20,
+       "generators": "0",
+       "status": "settling"
+      },
+      {
+       "hour": 21,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 22,
+       "generators": "0",
+       "status": "wade"
+      },
+      {
+       "hour": 23,
+       "generators": "0",
+       "status": "wade"
+      }
+     ],
+     "windows": [
+      [
+       9,
+       18
+      ]
+     ],
+     "verdict": "good"
+    },
+    {
+     "date": "2026-12-26",
      "hours": [
       {
        "hour": 0,
