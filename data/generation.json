@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T15:37+00:00",
+ "generated_utc": "2026-12-25T16:07+00:00",
  "rules": {
   "daylight_est": [
    7,
@@ -308,7 +308,7 @@
    "forecast": [
     {
      "day": "12/25/2026",
-     "avg_outflow_cfs": "345"
+     "avg_outflow_cfs": "343"
     },
     {
      "day": "12/26/2026",
