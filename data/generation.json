@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-02T03:07+00:00",
+ "generated_utc": "2027-01-02T03:37+00:00",
  "rules": {
   "daylight_est": [
    7,
@@ -25,7 +25,7 @@
     },
     {
      "day": "01/02/2027",
-     "avg_outflow_cfs": "95"
+     "avg_outflow_cfs": "105"
     },
     {
      "day": "01/03/2027",
