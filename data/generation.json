@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-02T15:37+00:00",
+ "generated_utc": "2027-01-02T16:07+00:00",
  "rules": {
   "daylight_est": [
    7,
@@ -312,7 +312,7 @@
    "forecast": [
     {
      "day": "01/02/2027",
-     "avg_outflow_cfs": "1,520"
+     "avg_outflow_cfs": "1,535"
     },
     {
      "day": "01/03/2027",
